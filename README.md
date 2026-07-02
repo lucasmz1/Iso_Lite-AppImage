@@ -4,3 +4,4 @@
 <br>This is open source made with qt.<br/>
 <br>Also distributed as AppImage.<br/>
 <br>I have no relation with xemu project<br/>
+<br>If you want to build it use: `qmake6 IsoLite.pro`<br/>
