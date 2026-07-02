@@ -1,5 +1,6 @@
 # Iso_Lite-AppImage
-This is a basic tool for re-dump xbox isos for using them in xemu.
-This projetc is a frontend to dd.
-This is open source made with qt.
-Also distributed as AppImage.
+<br>This is a basic tool for re-dump xbox isos for using them in xemu.<br/>
+<br>This projetc is a frontend to dd.<br/>
+<br>This is open source made with qt.<br/>
+<br>Also distributed as AppImage.<br/>
+<br>I have no relation with xemu project<br/>
