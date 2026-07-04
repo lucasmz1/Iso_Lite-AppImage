@@ -15,6 +15,7 @@ Widget::Widget(QWidget *parent)
     ui->setupUi(this);
     setWindowTitle("IsoLite");
 	this->setMaximumSize(466,232);
+	this->setMinimumSize(466,232);
 }
 
 Widget::~Widget() {
